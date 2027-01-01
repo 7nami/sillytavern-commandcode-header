@@ -1,0 +1,14 @@
+{
+    "name": "sillytavern-commandcode-header",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Offline development checks for the CommandCode SillyTavern extension",
+    "type": "module",
+    "scripts": {
+        "test": "node --test test/*.test.mjs",
+        "check": "node scripts/check-package.mjs && node --test test/*.test.mjs"
+    },
+    "devDependencies": {
+        "yaml": "2.8.3"
+    }
+}

@@ -1,0 +1,90 @@
+/* Namespaced to coexist with the original OpenCode extension's .ocgo-* UI. */
+.commandcode-header-settings {
+    margin: 8px 0;
+    padding: 8px;
+    border: 1px solid var(--SmartThemeBorderColor, rgba(128, 128, 128, 0.35));
+    border-radius: 8px;
+}
+
+.commandcode-header-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.commandcode-header-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.commandcode-header-hint,
+.commandcode-header-connection,
+.commandcode-header-source {
+    display: block;
+    margin: 6px 0;
+    font-size: 12px;
+    line-height: 1.5;
+    opacity: 0.85;
+}
+
+.commandcode-header-status {
+    margin: 8px 0;
+    padding: 8px;
+    border-left: 3px solid var(--SmartThemeQuoteColor, #5b9bd5);
+    background: rgba(128, 128, 128, 0.1);
+    border-radius: 4px;
+}
+
+.commandcode-header-status[data-tone="warning"] {
+    border-left-color: #e0a030;
+}
+
+.commandcode-header-id {
+    display: block;
+    margin: 6px 0 2px;
+    padding: 0;
+    font-size: 12px;
+    white-space: normal;
+    word-break: break-all;
+    user-select: text;
+}
+
+.commandcode-header-id[hidden],
+.commandcode-header-warning[hidden] {
+    display: none !important;
+}
+
+.commandcode-header-warning {
+    margin: 6px 0 0;
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.commandcode-header-connection[data-tone="ok"] {
+    opacity: 0.75;
+}
+
+.commandcode-header-connection[data-tone="warning"] {
+    color: var(--SmartThemeWarningTextColor, #e0a030);
+    opacity: 1;
+}
+
+.commandcode-header-settings .menu_button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: auto;
+    margin: 6px 0;
+    white-space: normal;
+}
+
+.commandcode-header-settings .menu_button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}

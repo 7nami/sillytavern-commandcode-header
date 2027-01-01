@@ -1,0 +1,12 @@
+{
+    "display_name": "CommandCode Session Header",
+    "version": "1.0.0",
+    "author": "Community rewrite based on dakkidaze/sillytavern-opencode-header",
+    "homePage": "https://commandcode.ai/docs/provider#session-id",
+    "description": "Adds the official CommandCode-Session-Id header using a persistent per-chat UUID for CommandCode Provider via Custom (OpenAI-compatible) Chat Completion. Existing custom headers are preserved.",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css"
+}
